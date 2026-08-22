@@ -4,7 +4,7 @@
 
 O sistema é uma aplicação interativa desenvolvida em C++ para resolver e visualizar dinamicamente o problema clássico da Torre de Hanói, utilizando a biblioteca gráfica Raylib.
 
-## Jogo & Algoritmo
+## Simulação & Algoritmo
 ### 1. Regras
 #### O objetivo é mover todos os discos da Haste de Origem para a Haste de Destino, respeitando três restrições fundamentais:
 
