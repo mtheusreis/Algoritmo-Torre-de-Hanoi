@@ -32,8 +32,8 @@ O sistema é uma aplicação interativa desenvolvida em C++ para resolver e visu
 </p>
 
 ## Imagem do Algoritmo
-<img width="1199" height="747" alt="image" src="https://github.com/user-attachments/assets/3646a971-3328-4f0a-a526-745821ac090d" />
-<img width="1199" height="747" alt="image" src="https://github.com/user-attachments/assets/eb4da46c-b407-4f8b-8129-4bc469f743bd" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/3646a971-3328-4f0a-a526-745821ac090d" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/eb4da46c-b407-4f8b-8129-4bc469f743bd" />
 
 
 
