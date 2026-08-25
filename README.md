@@ -31,3 +31,10 @@ O sistema é uma aplicação interativa desenvolvida em C++ para resolver e visu
   <img src="https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white" alt="OpenGL" height="40" />
 </p>
 
+## Imagem do Algoritmo
+<img width="1199" height="747" alt="image" src="https://github.com/user-attachments/assets/3646a971-3328-4f0a-a526-745821ac090d" />
+<img width="1199" height="747" alt="image" src="https://github.com/user-attachments/assets/eb4da46c-b407-4f8b-8129-4bc469f743bd" />
+
+
+
+
